@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Крутые факты</title>
+    <!-- Подключаем внешний CSS файл -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключаем шрифт -->
+    <style>
+        * {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            padding-top: 80px;
+        }
+        
+        .page-header {
+            text-align: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            font-size: 2.5rem;
+            padding: 30px 20px 40px;
+            width: 100%;
+        }
+        
+        .facts-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            padding-bottom: 40px;
+        }
+        
+        .facts-list {
+            max-width: 700px;
+            width: 100%;
+            padding: 0 20px;
+        }
+        
+        .facts-list ul {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+            width: 100%;
+        }
+        
+        .facts-list li {
+            color: white;
+            margin-bottom: 25px;
+            font-size: 1.2rem;
+            line-height: 1.6;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        
+        .facts-list li:before {
+            content: "★";
+            color: #FFD700;
+            font-size: 1.5rem;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body class="facts-page">
+    <!-- НАВИГАЦИОННОЕ МЕНЮ -->
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="facts.html" class="current-page">Факты</a>
+        <a href="memes.html">Мемы</a>
+        <a href="quotes.html">Цитаты</a>
+    </nav>
+    
+    <h1 class="page-header">Крутые факты обо мне</h1>
+    
+    <div class="facts-container">
+        <div class="facts-list">
+            <ul>
+                <li>Учусь в колледже Skypro</li>
+                <li>Умею создавать проекты</li>
+                <li>Я очень добрый</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

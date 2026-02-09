@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>мемы</title>
+    <!-- Подключаем внешний CSS файл -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключаем шрифт -->
+    <style>
+        * {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            padding-top: 80px;
+        }
+        
+        .page-header {
+            text-align: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            font-size: 2.5rem;
+            padding: 30px 20px 40px;
+            width: 100%;
+        }
+        
+        .meme-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            padding: 0 30px 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .meme-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+            max-width: 300px;
+        }
+        
+        .meme-img {
+            max-width: 100%;
+            max-height: 250px;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto 15px;
+            border: 3px solid white;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .meme-caption {
+            color: white;
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body class="memes-page">
+    <!-- НАВИГАЦИОННОЕ МЕНЮ -->
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="facts.html">Факты</a>
+        <a href="memes.html" class="current-page">Мемы</a>
+        <a href="quotes.html">Цитаты</a>
+    </nav>
+    
+    <h1 class="page-header">мои любимые мемы</h1>
+    
+    <div class="meme-container">
+        <div class="meme-item">
+            <img src="meme1.jpeg" alt="Мем 1" class="meme-img">
+            <div class="meme-caption">Мем #1</div>
+        </div>
+        
+        <div class="meme-item">
+            <img src="meme2.jpeg" alt="Мем 2" class="meme-img">
+            <div class="meme-caption">Мем #2</div>
+        </div>
+        
+        <div class="meme-item">
+            <img src="meme3.png" alt="Мем 3" class="meme-img">
+            <div class="meme-caption">Мем #3</div>
+        </div>
+        
+        <div class="meme-item">
+            <img src="meme4.jpeg" alt="Мем 4" class="meme-img">
+            <div class="meme-caption">Мем #4</div>
+        </div>
+    </div>
+</body>
+</html>

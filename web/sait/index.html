@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My_personal_page</title>
+    <!-- Подключаем внешний CSS файл -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключаем шрифт -->
+    <style>
+        @import url('fonts/main_font.css');
+        
+        * {
+            font-family: 'StratosSkyeng', sans-serif;
+        }
+        
+        .facts-list {
+            max-width: 600px;
+            margin: 30px auto;
+            text-align: left;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 25px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .facts-list ul {
+            padding-left: 20px;
+        }
+        
+        .facts-list li {
+            color: white;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body class="main-page">
+    <!-- НАВИГАЦИОННОЕ МЕНЮ -->
+    <nav>
+        <a href="index.html" class="current-page">Главная</a>
+        <a href="facts.html">Факты</a>
+        <a href="memes.html">Мемы</a>
+        <a href="quotes.html">Цитаты</a>
+    </nav>
+    
+    <div class="content center">
+        <h1>крутая личная страница Александра</h1>
+        <p>Привет. Это мой проект по изучению фронта, и в нём я хочу рассказать о себе крутые факты и потренировать мой код стайл.</p>
+        <img src="png.1.jpg" alt="" class="main-image">
+        
+        <div class="facts-list">
+            <h2 style="color: white; text-align: center; margin-bottom: 20px;">Немного обо мне:</h2>
+            <ul>
+                <li>Изучаю веб-разработку с большим энтузиазмом</li>
+                <li>Создаю интересные проекты </li>
+                <li>Планирую  учится в ближайшее время</li>
+            </ul>
+        </div>
+    </div>
+    <div class="in-one-line"></div>
+</body>
+</html>
